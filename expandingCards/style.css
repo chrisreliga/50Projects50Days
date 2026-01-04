@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: "Mulish", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 90vw;
+  gap: 1rem;
+}
+
+.panel {
+  background-position: center;
+  background-size: cover;
+  background-repeat: none;
+  height: 60vh;
+  border-radius: 5rem;
+  position: relative;
+  padding: 4rem;
+  cursor: pointer;
+  transition: flex 0.5s ease-in-out;
+}
+
+h3 {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  color: #fff;
+  font-size: 2rem;
+  opacity: 0;
+}
+
+.active {
+  background-size: cover;
+  /* width: 100%; */
+  flex: 1;
+}
+
+.panel.active h3 {
+  opacity: 1;
+}
